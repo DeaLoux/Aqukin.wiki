@@ -2,7 +2,7 @@
 Nodejs: 19.* or later
 
 # Setup
-1. .env
+## .env
 ### Description
 - This file should be created locally in your environment with the following fields
 ### Fields
@@ -19,7 +19,7 @@ Nodejs: 19.* or later
 - DB_USERNAME=<username for Aqukin to connect to the database>
 - DB_PASSWORD=<password for Aqukin to connect to the database>
 
-2. Commands
+## Commands
 - build: compile typescript into javascript
 - serve: run compiled using javascript code, should be used when deploying, required build
 - dev: run via typescript without compiling, on error log and continue running, recommended while testing code
