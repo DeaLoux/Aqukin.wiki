@@ -8,6 +8,6 @@ Delete a specified number (min 1, default 10, max 100) of messages in the curren
 
 ## emoji
 ### Options
-- name (optional): the exact id of the emoji without semicolon (not case sensitive),e.g. the id of the emoji :Aqua_Cry: can be `aqua_cry`
+- name (optional): the exact id of the emoji without semicolon (not case sensitive), e.g. the id of the emoji `:Aqua_Cry:` can be `aqua_cry`
 ### Description
 Send a specified custom guild emoji on the user's behalf
