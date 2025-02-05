@@ -18,6 +18,20 @@ Nodejs: 19.* or later
 - REDIS_URL=URL to your redis cache `redis://localhost:6379`
 
 ## Commands
-- build: compile typescript into javascript
-- serve: run compiled using javascript code, should be used when deploying, required build
-- dev: run via typescript without compiling, on error log and continue running, recommended while testing code
+1. Development
+
+```bash
+npm run dev
+```
+
+2. Production
+
+ - Build
+```bash
+npm run build
+```
+
+ - Production
+```bash
+npm run serve
+```
