@@ -14,11 +14,14 @@ cp .env.example .env
 - PUBLIC_KEY=your bot public key
 - APP_ID=your application ID
 
+- REDIS_URL=URL to your redis cache, e.g. `redis://localhost:6379/0`
+
 - GUILD_ID=main server ID
 - OWNER_ID=your discord ID
 - INVITE_LINK=your bot invite link
 
-- REDIS_URL=URL to your redis cache `redis://localhost:6379`
+- LOGGER_URL=URL to your graylog server
+- LOG_LEVEL=log level
 
 ## Commands
 1. Development
