@@ -25,13 +25,10 @@ npm run dev
 ```
 
 2. Production
-
- - Build
 ```bash
 npm run build
 ```
 
- - Production
 ```bash
 npm run serve
 ```
