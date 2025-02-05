@@ -2,9 +2,12 @@
 Nodejs: 19.* or later
 
 # Setup
-## .env
-### Description
-- This file should be created locally in your environment with the following fields
+### Environment Variables
+- Create .env file from the example template
+
+```bash
+cp .env.example .env
+```
 
 ### Fields
 - BOT_TOKEN=your bot token
