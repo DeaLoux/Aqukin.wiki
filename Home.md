@@ -6,4 +6,4 @@ Welcome masters, you can find everything you need to know about [Aqukin](https:/
 ### [Info Commands](https://github.com/dl-workspace/Aqukin/wiki/Info-Commands)
 
 # Development
-### [Deployment](https://github.com/dl-workspace/Aqukin/wiki/Deployment)
+### [Setup](https://github.com/dl-workspace/Aqukin/wiki/Deployment)
